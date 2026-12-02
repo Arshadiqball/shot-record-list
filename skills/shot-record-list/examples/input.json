@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "MMR",
+    "Tdap",
+    "flu",
+    "varicella"
+  ],
+  "picked": [
+    "MMR",
+    "Tdap",
+    "flu"
+  ]
+}
